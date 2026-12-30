@@ -1,0 +1,6 @@
+{
+  "name": "Meridian University Portal",
+  "description": "Role-based university management system with admin ID issuance, faculty attendance and grading, and student profile management powered by PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
